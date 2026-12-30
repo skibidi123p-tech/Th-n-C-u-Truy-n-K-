@@ -1,0 +1,6 @@
+{
+  "name": "Thần Câu Truyền Kỳ",
+  "description": "Trò chơi câu cá kiếm hiệp 2D với nhân vật Giang Lão, tuyệt kỹ Thái Cực Điếu Pháp, Nặng Thiên Cần và Càn Khôn Đại Na Di.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
